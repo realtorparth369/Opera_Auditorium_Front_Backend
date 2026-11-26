@@ -1,0 +1,22 @@
+{
+  "name": "calgaryopera-backend",
+  "version": "1.0.0",
+  "description": "CalgaryOpera ticketing backend",
+  "license": "ISC",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "login": "node examples/login.js",
+    "fetch-performances": "node examples/fetchAllPerformancesDetails.js"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.24.5"
+  }
+}
